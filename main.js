@@ -2,7 +2,7 @@ function checkConsumption(){
     let consumption = Number(document.getElementById("kilowat").value);
 
     if(consumption<0){
-        document.getElementById("kilowat").innerHTML = "Please input a non-negative number.";
+        document.getElementById("status").innerHTML = "Please input a non-negative number.";
         
     }
 

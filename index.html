@@ -10,13 +10,25 @@
     <link rel="stylesheet" type="text/css" href="styles.css">
 </head>
 <body>
-     <div class="container">
-        <h1>Electricity Consumption Classifier</h1>
-        <input type="number" class="form-control" min="1" id="kilowat" placeholder="Input Kilowat">
-        <br>
-        <button type="button" class="btn btn-primary" onclick="checkConsumption()" onclick="window.alert()">Consumption Classification</button>
+    <header class="navbar navbar-expand-md bg-dark navbar-dark">
+    <div class="container-fluid d-flex align-items-center justify-content-between">
+        <div class="d-flex align-items-center">
+            <img src="electric logo.jpg" alt="Logo" class="me-2 rounded-circle" style="height:80px; width:80px;">   
+            <span class="text-white fw-bold fs-4">kWh</span>
+        </div>   
 
+        <form class="d-flex">
+            <input type="number" class="form-control me-2" min="1" id="kilowat" placeholder="Input Kilowat">
+        
+            <p id="status" class="text-danger"></p>
+        
+            <br>
+            <button type="button" class="btn btn-primary" onclick="checkConsumption()" onclick="window.alert()">Consumption Classification</button>
+            <button type="button" class="btn btn-success" onclick="window.location.reload()">Refresh</button>
+
+        </form>  
     </div>
+    </header>
 
     <script src="main.js"></script>
 </body>
